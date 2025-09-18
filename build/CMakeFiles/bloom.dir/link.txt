@@ -1,0 +1,2 @@
+/usr/bin/ar qc libbloom.a CMakeFiles/bloom.dir/src/bloom.c.o
+/usr/bin/ranlib libbloom.a
